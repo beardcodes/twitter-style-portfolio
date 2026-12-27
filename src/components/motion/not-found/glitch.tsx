@@ -24,10 +24,7 @@ function Scramble({ text }: { text: string }) {
   const [display, setDisplay] = useState(text);
 
   useEffect(() => {
-    if (reduce) {
-      setDisplay(text);
-      return;
-    }
+    if (reduce) return;
     const chars = text.split("");
     const start = performance.now();
     let raf = 0;
@@ -58,7 +55,7 @@ function Scramble({ text }: { text: string }) {
     return () => cancelAnimationFrame(raf);
   }, [text, reduce]);
 
-  return <span className="tabular-nums">{display}</span>;
+  return <span className="tabular-nums">{reduce ? text : display}</span>;
 }
 
 export function NotFoundGlitch({

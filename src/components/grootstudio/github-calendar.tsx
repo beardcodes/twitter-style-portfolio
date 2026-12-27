@@ -1,6 +1,6 @@
 "use client"
 
-import { memo, useMemo, useState, useEffect, useId, useRef } from "react"
+import { memo, useMemo, useState, useEffect, useRef } from "react"
 import { cn } from "@/lib/utils"
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip"
 
@@ -283,7 +283,6 @@ export const GithubCalendar = memo(function GithubCalendar({
     showLegend = true,
     className,
 }: GithubCalendarProps) {
-    const id = useId()
     // Scroll ref — used to auto-scroll to most recent months on compact viewports
     const scrollRef = useRef<HTMLDivElement>(null)
     const [isDark, setIsDark] = useState(false)
@@ -312,11 +311,8 @@ export const GithubCalendar = memo(function GithubCalendar({
     const [fetchError, setFetchError] = useState<string | null>(null)
 
     useEffect(() => {
+        // ponytail: state starts as loading; username never changes here. Pass key={username} if it ever does.
         if (!username) return
-        setFetchedData(null)
-        setFetchError(null)
-        setLoading(true)
-
         fetchContributions(username)
             .then((d) => setFetchedData(d))
             .catch((e) => setFetchError(e instanceof Error ? e.message : String(e)))
@@ -324,7 +320,7 @@ export const GithubCalendar = memo(function GithubCalendar({
     }, [username])
 
     // ── Choose data source ─────────────────────────────────────────────────
-    const data: ContributionData = dataProp ?? fetchedData ?? {}
+    const data: ContributionData = useMemo(() => dataProp ?? fetchedData ?? {}, [dataProp, fetchedData])
 
     // ── Resolve dates ──────────────────────────────────────────────────────
     const resolvedEnd = endDate ?? formatDate(new Date())
@@ -362,7 +358,8 @@ export const GithubCalendar = memo(function GithubCalendar({
 
     // ── Stats ──────────────────────────────────────────────────────────────
     const stats = useMemo(() => {
-        const entries = Object.entries(data)
+        // the API returns every year; count only the range the grid shows
+        const entries = Object.entries(data).filter(([d]) => d >= resolvedStart && d <= resolvedEnd)
         const total = entries.reduce((sum, [, v]) => sum + (v.count ?? (v.level > 0 ? 1 : 0)), 0)
         const activeDays = entries.filter(([, v]) => v.level > 0).length
         const maxStreak = (() => {
@@ -383,7 +380,7 @@ export const GithubCalendar = memo(function GithubCalendar({
             return max
         })()
         return { total, activeDays, maxStreak }
-    }, [data])
+    }, [data, resolvedStart, resolvedEnd])
 
     // ── Dimensions ────────────────────────────────────────────────────────
     const step = cellSize + cellGap
@@ -553,7 +550,7 @@ export const GithubCalendar = memo(function GithubCalendar({
                             )}
                             <span>contributed</span>
                             <span className="font-semibold text-foreground">{stats.total.toLocaleString()}</span>
-                            <span>this year on</span>
+                            <span>in the last year on</span>
                             <a href={`https://github.com/${username}`} className="underline font-medium text-foreground">GitHub</a>
                         </div>
                     )}
