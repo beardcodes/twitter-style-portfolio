@@ -4,6 +4,7 @@ import { notFound } from "next/navigation"
 
 import { Markdown } from "@/components/markdown"
 import { ARTICLES } from "@/content/articles"
+import { OG_IMAGE } from "@/lib/utils"
 
 export function generateStaticParams() {
   return ARTICLES.map((article) => ({ slug: article.slug }))
@@ -18,12 +19,14 @@ export async function generateMetadata(
   return {
     title: article.title,
     description: article.description,
+    alternates: { canonical: `/blog/${article.slug}` },
     openGraph: {
       type: "article",
       url: `/blog/${article.slug}`,
       title: article.title,
       description: article.description,
       publishedTime: article.date,
+      images: [OG_IMAGE],
     },
   }
 }

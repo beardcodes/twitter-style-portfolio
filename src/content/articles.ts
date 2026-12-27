@@ -899,7 +899,7 @@ Recurring revenue is predictable. Investors like it. It makes the business easie
 
 For [KitaPhone](https://kitaphone.com), I decided not to do that.
 
-KitaPhone uses **pay-as-you-go credits**. There are no subscriptions and no recurring fees, and credits never expire.
+KitaPhone uses **pay-as-you-go credits**. Calling needs no subscription, and credits never expire. If you choose to rent your own phone number, that is billed monthly.
 
 Here is why.
 
@@ -975,7 +975,7 @@ Revenue is less predictable than a subscription.
 
 Customers who only call once a year are hard to plan around.
 
-There is no monthly recurring revenue number to look at.
+Calling credits do not add up to a neat monthly recurring revenue number.
 
 But I think the alternative would have created a worse product for the people I am actually building for: travellers, expats, digital nomads and anyone who occasionally needs to reach a phone number in another country.
 
