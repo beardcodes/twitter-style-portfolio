@@ -37,8 +37,8 @@ const PROJECTS = [
     name: "KitaPhone",
     status: "Live",
     description:
-      "Browser-based international calling — no app, no SIM, just open and call.",
-    metric: "Building",
+      "Call mobiles and landlines abroad from your browser. No app, no SIM. SMS, virtual numbers and team accounts too.",
+    metric: "180 destinations",
     href: "https://kitaphone.com",
   },
   {
@@ -46,7 +46,7 @@ const PROJECTS = [
     status: "Live",
     description: "This site. Next.js 16, Tailwind v4, shadcn registries.",
     metric: "Open source",
-    href: "https://github.com/beardcodes",
+    href: "https://github.com/beardcodes/twitter-style-portfolio",
   },
 ]
 

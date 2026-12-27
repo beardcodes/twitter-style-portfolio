@@ -882,7 +882,7 @@ Writing this article reminded me that explaining how a product works is part of 
 
 If someone is going to call their bank or their family through a product built by one person in Kuala Lumpur, they deserve to understand what is happening behind the call button.
 
-If you want to see it working, [your first call on KitaPhone is free](https://kitaphone.com).`,
+If you want to see it working, [your first minute on KitaPhone is free](https://kitaphone.com) for eligible destinations.`,
   },
   {
     slug: "why-kitaphone-uses-credits-not-a-subscription",
@@ -949,11 +949,11 @@ Sign up with an email address, with no phone verification.
 
 No card required to start.
 
-**The first call is free.**
+**The first minute is free for eligible destinations.**
 
 Asking for a card or a subscription before someone has made a single call is asking them to trust a product they have never used.
 
-A free first call reverses that. The product has to earn the payment.
+A free first minute reverses that. The product has to earn the payment.
 
 ## Transparent Rates
 
@@ -995,6 +995,6 @@ For KitaPhone, the pricing says something simple:
 
 **Pay for what you use, keep what you do not, and try it before you pay anything.**
 
-If you need to call someone abroad, [you can try your first call free](https://kitaphone.com).`,
+If you need to call someone abroad, [you can try your first minute free](https://kitaphone.com) for eligible destinations.`,
   },
 ]
