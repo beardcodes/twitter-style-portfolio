@@ -17,7 +17,7 @@ const PROFILE = {
   tagline: "I build stuff online and write on LinkedIn",
   location: "Currently living in Malaysia",
   photo: "/profile-pic.jpg",
-  stat: "1,815 followers on LinkedIn",
+  stat: "1,955 followers on LinkedIn",
   email: "beardnetworks@gmail.com",
   github: "beardcodes",
   linkedin: "https://www.linkedin.com/in/zakaryaelquaroui",
@@ -30,7 +30,7 @@ const PROJECTS = [
     status: "Live",
     description:
       "Turns bank statement PDFs into clean CSV/Excel, ready for accounting.",
-    metric: "In beta",
+    metric: "5 free conversions",
     href: "https://bankconvert.org",
   },
   {
@@ -40,6 +40,14 @@ const PROJECTS = [
       "Call mobiles and landlines abroad from your browser. No app, no SIM. SMS, virtual numbers and team accounts too.",
     metric: "180 destinations",
     href: "https://kitaphone.com",
+  },
+  {
+    name: "beardnetworks Docs",
+    status: "Live",
+    description:
+      "Working homelab notes: Proxmox, Docker, Kubernetes and self-hosted services.",
+    metric: "Homelab",
+    href: "https://beardnetworks.cc",
   },
   {
     name: "Bento Portfolio",
@@ -52,8 +60,8 @@ const PROJECTS = [
 
 const EXPERIENCE = [
   {
-    company: "BankConvert",
-    role: "Indie Hacker",
+    company: "KitaPhone & BankConvert",
+    role: "Indie Developer",
     period: "Oct 2025 — Present",
     points: [
       "Building and shipping self-hosted web tools and automation workflows solo.",
@@ -83,7 +91,8 @@ const EXPERIENCE = [
 
 
 const ARTICLES = [
-  ...POSTS.map((post) => ({
+  // articles.ts is oldest first; show newest first
+  ...[...POSTS].reverse().map((post) => ({
     title: post.title,
     blurb: post.description,
     tag: post.tag,

@@ -997,4 +997,109 @@ For KitaPhone, the pricing says something simple:
 
 If you need to call someone abroad, [you can try your first minute free](https://kitaphone.com) for eligible destinations.`,
   },
+  {
+    slug: "can-whatsapp-call-a-landline",
+    title: "Can WhatsApp Call a Landline? What Works Instead",
+    description:
+      "WhatsApp cannot call landlines or numbers without WhatsApp. Here is why, and how to call any phone abroad from a browser, a carrier plan or Wi-Fi calling.",
+    tag: "Guide",
+    date: "2026-12-27",
+    body: `**No. WhatsApp cannot call a landline.** It can only call people who have WhatsApp on the number you are calling.
+
+The same is true for a mobile number that is not registered on WhatsApp. To reach either one, you need a service that connects to the regular phone network.
+
+I build one of those services, [KitaPhone](https://kitaphone.com), so I am not neutral here. I will cover the other options too, because sometimes they are the better choice.
+
+## Why WhatsApp Cannot Call Landlines
+
+A WhatsApp call never touches the phone network.
+
+Your voice travels over the internet from your WhatsApp account to someone else's. The phone number is only used to identify the account.
+
+A landline has no app and no account, so there is nothing on the other end for WhatsApp to connect to.
+
+Reaching it takes a bridge between the internet and the phone network. Carriers charge to complete those calls, which is why calls to real phone numbers usually cost money and app-to-app calls do not.
+
+## But Can I Register WhatsApp With a Landline?
+
+This is where a lot of the confusion comes from.
+
+You can use a landline number to **register** a WhatsApp account, by receiving the verification code as a phone call.
+
+That lets people message that number on WhatsApp. It does not let WhatsApp dial landlines.
+
+## When You Need a Real Phone Call
+
+If the person you are calling has WhatsApp, use WhatsApp. It is free and it works.
+
+The problem is everyone who does not:
+
+A bank that only lists a landline.
+
+A government office or an embassy.
+
+A hotel, a clinic or an airline.
+
+A relative who still prefers the house phone.
+
+For those calls, you have three main options.
+
+## Option One: Your Mobile Carrier
+
+You can dial the number from your phone as usual.
+
+It needs no setup, and it is the obvious choice if your plan already includes the country you are calling.
+
+If it does not, check the price first. International and roaming rates vary a lot between carriers.
+
+## Option Two: Wi-Fi Calling
+
+Wi-Fi calling sends a normal carrier call over Wi-Fi instead of a mobile tower.
+
+It can be very useful when you are abroad and calling a number back home. Some carriers charge nothing extra for that.
+
+**Wi-Fi calling does not mean free calling.** Calls to other countries are often billed at your carrier's international rates, and not every carrier supports it abroad. Check your plan before you rely on it.
+
+## Option Three: Calling From a Browser
+
+The third option is a service that places the call on the phone network for you.
+
+That is what KitaPhone does. You call from a browser tab, and the other person answers a normal phone. They need no app and no internet connection.
+
+I explained the technical side in [how KitaPhone turns a browser tab into a phone line](/blog/how-kitaphone-turns-a-browser-tab-into-a-phone-line).
+
+## How to Call a Landline From Your Browser
+
+**1. Sign up.** Create a KitaPhone account with your email address.
+
+**2. Check the rate.** Landlines and mobiles are priced separately, so look up the country on the [rates page](https://kitaphone.com/rates). Calls are billed in whole minutes, rounded up.
+
+**3. Test your microphone.** The [microphone test](https://kitaphone.com/tools/microphone-test) shows whether your browser can hear you.
+
+**4. Dial the full international number.** Start with + and the country code. In many countries, you also drop the first 0 of the local number. A London number written as 020 becomes +44 20.
+
+You pay from prepaid credit that does not expire, and there is no mandatory subscription.
+
+## What to Know Before You Call
+
+Browser calling has limits too.
+
+Call quality depends on your internet connection.
+
+The person you call may not recognise the number they see, because calls show a shared caller ID by default. You can verify your own mobile number to show that instead.
+
+And do not rely on a browser service for emergency calls. Use the local emergency number from a regular phone.
+
+## Which One Should You Use?
+
+**They have WhatsApp:** use WhatsApp.
+
+**Your plan includes the country:** use your carrier.
+
+**You are abroad and calling home:** check whether your carrier offers Wi-Fi calling.
+
+**You need to reach a landline or a mobile without WhatsApp, and your plan does not cover it:** call from a browser.
+
+If that last one is you, [your first minute on KitaPhone is free](https://kitaphone.com) for eligible destinations.`,
+  },
 ]
